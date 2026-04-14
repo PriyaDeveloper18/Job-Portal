@@ -1,0 +1,46 @@
+<section class="container my-5 work-sans ">
+  <div class="row">
+    <div class="col-lg-8">
+      <div class="card mb-3 p-3" *ngFor="let job of jobs">
+        <div class="row align-items-center">
+          <div class="col-md-2 text-center">
+            <img [src]="job.logo" width="60" class="img-fluid">
+          </div>
+          <div class="col-md-7">
+            <h5 class="fw-bold">{{ job.title }}</h5>
+            <p class="text-muted mb-1">{{ job.company }}</p>
+            <div class="d-flex gap-2">
+              <span class="badge bg-light text-dark">{{ job.tag1 }}</span>
+              <span class="badge bg-light text-dark">{{ job.tag2 }}</span>
+            </div>
+            <div class="mt-2 text-muted small">
+              <i class="fa-solid fa-location-dot"></i> {{ job.loc }} •
+              <i class="fa-solid fa-dollar-sign"></i> {{ job.salary }} •
+              <i class="fa-regular fa-clock"></i> {{ job.type }}
+            </div>
+          </div>
+          <div class="col-md-3 text-end">
+            <button class="btn btn-outline-success">Apply</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card p-4">
+        <h5>Job Type</h5>
+        <div *ngFor="let type of jobTypes">
+          <input type="checkbox" class="me-2"> {{ type }}
+        </div>
+
+        <h5 class="mt-5" routerLink="/">Filter By Salary</h5>
+        <input type="range" class="form-range" min="1200" max="5000">
+
+        <h5 class="mt-4">Filter By Tag</h5>
+        <div class="d-flex flex-wrap gap-2">
+          <button class="btn btn-sm btn-light" *ngFor="let tag of tags">{{ tag }}</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

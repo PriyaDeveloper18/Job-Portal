@@ -1,0 +1,157 @@
+.banner {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.banner-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #00b06b;
+    box-shadow: 0 0 5px rgba(0, 176, 107, 0.3);
+    transition: all 0.3s ease;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: black;
+}
+
+.banner-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.job-info-form {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 20px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+input,
+select {
+    padding: 12px;
+    border: 1px solid #d1e7e4;
+    border-radius: 4px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 5px;
+    font-size: 0.9em;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+
+textarea {
+    border-radius: 0 0 4px 4px;
+}
+
+.form-checkbox {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.post-btn {
+    background-color: #00a896;
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.post-btn:hover {
+    background-color: #008f80;
+    /* Thoda dark shade for hover effect */
+}
+
+@media (max-width: 992px) {
+
+    .banner-text h1 {
+        font-size: 36px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .banner-img {
+        height: 220px;
+    }
+
+    .banner-text h1 {
+        font-size: 26px;
+    }
+
+    .job-info-form {
+        padding: 20px;
+    }
+
+    .radio-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .post-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .banner-text h1 {
+        font-size: 20px;
+    }
+
+    input,
+    select,
+    textarea {
+        padding: 10px;
+        font-size: 13px;
+    }
+}

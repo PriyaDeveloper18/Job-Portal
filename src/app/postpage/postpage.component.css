@@ -1,0 +1,140 @@
+.job-post-form {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #00b06b;
+    box-shadow: 0 0 5px rgba(0, 176, 107, 0.3);
+    transition: all 0.3s ease;
+}
+
+.signup-notice {
+    border: 1px solid #eee;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.signup-btn {
+    background: #00b06b;
+    color: white;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.full-width {
+    margin-bottom: 20px;
+}
+
+.company-form {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.file-upload {
+    margin-bottom: 30px;
+}
+
+.file-upload label {
+    font-weight: bold;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.full-width {
+    grid-column: span 2;
+}
+
+.final-section {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.logo-upload {
+    margin-bottom: 30px;
+}
+
+.logo-upload label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.upload-area {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#logo-file::file-selector-button {
+    padding: 10px 20px;
+    background: #f8f8f8;
+    border: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.submit-job-btn {
+    background-color: #00b06b;
+    color: white;
+    padding: 18px 40px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: 0.3s;
+}
+
+.submit-job-btn:hover {
+    background-color: #008f56;
+}

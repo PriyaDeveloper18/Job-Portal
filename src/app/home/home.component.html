@@ -1,0 +1,169 @@
+<section class="hero-section work-sans ">
+    <div class="hero-content">
+        <h1>Your Career's <span class="highlight">Opportunity.</span></h1>
+        <p>2400 Peoples are daily search in this portal, 100 user added job portal!</p>
+
+        <div class="stats-row">
+            <div class="stat-item"><i class="fa-solid fa-briefcase"></i> <span>Live Jobs</span>
+                <h3>20223</h3>
+            </div>
+            <div class="stat-item"><i class="fa-solid fa-building"></i> <span>Companies</span>
+                <h3>803 +</h3>
+            </div>
+            <div class="stat-item"><i class="fa-solid fa-magnifying-glass"></i> <span>Candidates</span>
+                <h3>500 +</h3>
+            </div>
+            <div class="stat-item"><i class="fa-solid fa-gift"></i> <span>New Jobs</span>
+                <h3>102 +</h3>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Job Title">
+            <select>
+                <option>Category</option>
+
+                <option value="">UI/UX Designer</option>
+                <option value="">Web developer</option>
+                <option value="">Digital Marketing</option>
+                <option value="">Cyber Security</option>
+
+            </select>
+            <button class="btn-search">Search</button>
+        </div>
+    </div>
+</section>
+<!-- category section  -->
+
+<!-- category section 1  -->
+<section class="container my-5 work-sans ">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h2 class="fw-bold">Popular Category List</h2>
+            <p class="text-muted">To choose your trending job dream & to make future bright.</p>
+        </div>
+        <div>
+            <button class="btn btn-outline-secondary me-2"><i class="fa-solid fa-chevron-left"></i></button>
+            <button class="btn btn-outline-secondary"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-3 col-md-6" *ngFor="let cat of popularCategories">
+            <div class="card category-item border-0">
+                <img [src]="cat.image" class="card-img" alt="category">
+                <div class="card-img-overlay d-flex flex-column justify-content-end p-4">
+                    <span class="badge position-absolute top-0 end-0 m-3"
+                        [ngClass]="cat.tag === 'Popular' ? 'bg-success' : 'bg-warning'">{{ cat.tag }}</span>
+
+                    <i [class]="cat.icon + ' text-primary mb-2'"></i>
+                    <h5 class="text-white fw-bold">{{ cat.title }}</h5>
+                    <p class="text-white-50">Open Post: {{ cat.posts }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- category section 2 -->
+<section class="container my-5 work-sans ">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Categories</h2>
+        <p class="text-muted">Mauris ut cursus nunc. Morbi eleifend, ligula at consectetur vehicula</p>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-lg-3 col-md-6" *ngFor="let cat of categories">
+            <div class="card category-card h-100 border-0 shadow-sm">
+                <img [src]="cat.image" class="card-img-top" alt="category">
+                <div class="card-body p-4">
+                    <div class="icon-box mb-3">
+                        <i [class]="cat.icon"></i>
+                    </div>
+                    <h5 class="fw-bold">{{ cat.title }}</h5>
+                    <span class="badge bg-success">Posted Jobs: {{ cat.jobs }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ==featured list ==== -->
+<section class="container my-5 work-sans ">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold">Latest Featured Jobs</h2>
+        <p class="text-muted">To choose your trending job dream & to make future bright.</p>
+
+        <div class="d-flex justify-content-center gap-3 mt-4">
+            <button *ngFor="let cat of categorie" (click)="selectCategory(cat)"
+                [class.active-btn]="activeCategory === cat" [class.inactive-btn]="activeCategory !== cat"
+                class="btn rounded-pill px-4">
+                {{ cat }}
+            </button>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <ng-container *ngFor="let job of jobs">
+            <div class="col-lg-4 col-md-6" *ngIf="job.category === activeCategory">
+                <div class="card job-card shadow-sm border-0 h-100 p-3">
+                    <img [src]="job.image" class="card-img-top rounded mb-3" alt="job">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-2">
+                            <img [src]="job.logo" class="rounded-circle me-2" width="30">
+                            <div>
+                                <h6 class="mb-0 fw-bold">{{ job.title }}</h6>
+                                <small class="text-muted">{{ job.company }} | Deadline: {{ job.deadline }}</small>
+                            </div>
+                        </div>
+                        <ul class="list-unstyled  small mt-3">
+                            <li><i class="fa-solid fa-money-bill me-2"></i> Salary: {{ job.salary }}</li>
+                            <li><i class="fa-solid fa-briefcase me-2"></i> Experience: {{ job.exp }}</li>
+                            <li><i class="fa-solid fa-location-dot me-2"></i> Location: {{ job.location }}</li>
+                        </ul>
+                        <div class="d-flex justify-content-between align-items-center mt-3">
+                            <span class="badge"
+                                [ngClass]="job.type === 'Full Time' ? 'bg-warning text-dark' : 'bg-light text-dark'">
+                                {{ job.type }}
+                            </span>
+                            <a href="#" class="text-decoration-none fw-bold" style="color: #00a6a6;">
+                                Apply Now <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </ng-container>
+    </div>
+</section>
+
+<!-- =====to know about jobs section ============ -->
+<section class="container my-5 work-sans ">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h2 class="fw-bold">To Know About <span class="text-info">JOBES</span></h2>
+            <p class="text-muted mb-5">To much valuable feed from our trusted users in world-wide.</p>
+
+            <div class="feature-list">
+                <div class="d-flex mb-4" *ngFor="let item of features">
+                    <div class="icon-box me-3"><i [class]="item.icon"></i></div>
+                    <div>
+                        <h5 class="fw-bold">{{ item.title }}</h5>
+                        <p class="text-muted small">{{ item.desc }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-6 position-relative">
+            <img src="https://demo.egenslab.com/html/jobes/preview/assets/images/bg/about-img-31.png"
+                class="img-fluid rounded shadow" width="70%">
+            <div class="bg-white p-3 rounded shadow-sm position-absolute bottom-0 end-0 me-3" style="width: 250px;">
+                <div class="d-flex align-items-center">
+                    <i class="fa-solid fa-star text-info me-2"></i>
+                    <h6 class="mb-0">Best Quality For Jobs Site</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

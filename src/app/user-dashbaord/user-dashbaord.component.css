@@ -1,0 +1,19 @@
+.nav-link:hover {
+    background: #f0fdfd;
+    border-radius: 5px;
+}
+
+.table th {
+    background: #f8f9fa;
+}
+
+.badge {
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}

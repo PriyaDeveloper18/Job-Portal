@@ -1,0 +1,47 @@
+.icon-box {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.work-sans {
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.card {
+    border-left: 5px solid transparent;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card:nth-child(1) {
+    border-left-color: #00a6a6;
+}
+
+.card:nth-child(2) {
+    border-left-color: #4285f4;
+}
+
+.card:nth-child(3) {
+    border-left-color: #f4b400;
+}
+
+.card:nth-child(4) {
+    border-left-color: #db4437;
+}
+
+.dash {
+    margin-left: 125px;
+    padding: 25px;
+    color: #6366f1;
+}
